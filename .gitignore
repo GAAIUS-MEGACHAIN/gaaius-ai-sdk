@@ -1,0 +1,14 @@
+# General
+node_modules/
+.DS_Store
+.env
+*.log
+__pycache__/
+target/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.idea/
+.vscode/
